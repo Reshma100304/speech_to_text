@@ -1,41 +1,5 @@
 https://speech-to-text-eece96bsn-reshmasasanapuri-8950s-projects.vercel.app/
 
-Skip to content
-Navigation Menu
-reshma250003
-speech_to_text
-
-Type / to search
-Code
-Issues
-Pull requests
-Actions
-Projects
-Wiki
-Security
-Insights
-Settings
-Owner avatar
-speech_to_text
-Public
-reshma250003/speech_to_text
-Go to file
-t
-Name		
-reshma250003
-reshma250003
-Create README.md
-0085451
- · 
-19 minutes ago
-antigravity
-initial commit
-28 minutes ago
-README.md
-Create README.md
-19 minutes ago
-Repository files navigation
-README
 🎙️ Voice Command Interface (Web Speech API)
 
 A lightweight browser-based voice assistant that converts speech to text, processes user commands, executes actions, and responds using synthesized voice.
